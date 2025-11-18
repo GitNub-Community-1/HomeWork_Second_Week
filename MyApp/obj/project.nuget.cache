@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "4OLimyrTW9Q=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\LLC LEADER\\OneDrive\\Рабочий стол\\WebApiDotnet\\HomeinConsole\\MyApp\\MyApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\LLC LEADER\\.nuget\\packages\\microsoft.win32.systemevents\\6.0.0\\microsoft.win32.systemevents.6.0.0.nupkg.sha512",
+    "C:\\Users\\LLC LEADER\\.nuget\\packages\\qrcoder\\1.7.0\\qrcoder.1.7.0.nupkg.sha512",
+    "C:\\Users\\LLC LEADER\\.nuget\\packages\\system.drawing.common\\6.0.0\\system.drawing.common.6.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,9 @@
+11/17/2025 6:20:15 PM: Создана папка C:\Users\LLC LEADER\OneDrive\Рабочий стол\WebApiDotnet\HomeinConsole\MyApp\bin\Debug\net9.0\Data
+11/18/2025 6:21:44 PM: Создана папка C:\Users\LLC LEADER\OneDrive\Рабочий стол\WebApiDotnet\HomeinConsole\MyApp\bin\Debug\net9.0\Data
+11/18/2025 6:21:45 PM: Создан QRCode с данными: Processed: C:\Users\LLC LEADER\OneDrive\Рабочий стол\WebApiDotnet\HomeinConsole\MyApp\bin\Debug\net9.0\Data, Timestamp: 11/18/2025 6:21:44 PM
+11/18/2025 6:21:45 PM: Создана папка C:\Users\LLC LEADER\OneDrive\Рабочий стол\WebApiDotnet\HomeinConsole\MyApp\bin\Debug\net9.0\Data\QRCode
+11/18/2025 6:21:45 PM: Создан QRCode с данными: Processed: C:\Users\LLC LEADER\OneDrive\Рабочий стол\WebApiDotnet\HomeinConsole\MyApp\bin\Debug\net9.0\Data\QRCode, Timestamp: 11/18/2025 6:21:45 PM
+11/18/2025 6:21:46 PM: Создана папка C:\Users\LLC LEADER\OneDrive\Рабочий стол\WebApiDotnet\HomeinConsole\MyApp\bin\Debug\net9.0\Data\Input
+11/18/2025 6:21:46 PM: Создан QRCode с данными: Processed: C:\Users\LLC LEADER\OneDrive\Рабочий стол\WebApiDotnet\HomeinConsole\MyApp\bin\Debug\net9.0\Data\Input, Timestamp: 11/18/2025 6:21:46 PM
+11/18/2025 6:21:48 PM: Создана папка C:\Users\LLC LEADER\OneDrive\Рабочий стол\WebApiDotnet\HomeinConsole\MyApp\bin\Debug\net9.0\Data\Output
+11/18/2025 6:21:48 PM: Создан QRCode с данными: Processed: C:\Users\LLC LEADER\OneDrive\Рабочий стол\WebApiDotnet\HomeinConsole\MyApp\bin\Debug\net9.0\Data\Output, Timestamp: 11/18/2025 6:21:48 PM
